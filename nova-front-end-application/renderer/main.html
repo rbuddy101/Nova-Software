@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>NOVA</title>
+        <style>
+            html {
+                font-family: sans-serif;
+                background: #2B2E3B;
+                color: #9FEAF9;
+            }
+        </style>
+        <link rel="stylesheet" href="main.css">
+        <script>
+            if (typeof module === 'object') {
+                window.module = module;
+                module = undefined;
+            }
+        </script>
+        <script type="text/javascript" src="../Assets/js/jQuery.js"></script>
+        <script type="text/javascript" src="../Assets/js/jquery.mask.js"></script>
+
+        <script src="../Assets/js/chart.min.js"></script>
+
+
+        <script>
+            if (window.module) 
+                module = window.module;
+        </script>
+    </head>
+    <body>
+        <video id="background-video" autoplay loop>
+            <source src="../Assets/img/slow_1.mp4" type="video/mp4">
+        </video>
+        <audio id="background-music">
+            <source src="../Assets/audio/long.mp3" type="audio/mpeg">
+            Your OS does not support the audio element.
+        </audio>
+        <audio id="login-sound">
+            <source src="../Assets/audio/access_granted.wav" type="audio/mpeg">
+            Your OS does not support the audio element.
+        </audio>
+        <audio id="wrong-password">
+            <source src="../Assets/audio/wrong_password.mp3" type="audio/mpeg">
+            Your OS does not support the audio element.
+        </audio>
+        <audio id="checkout-sound">
+            <source src="../Assets/audio/loot_sound.mp3" type="audio/mpeg">
+            Your OS does not support the audio element.
+        </audio>
+        <div class="main wrapper">
+
+            <!-- <div class="halfer animated-hands" style="padding-right:0px; opacity:0;">
+                <img id="robot-hands" src="../Assets/img/robot-hands.png">
+                <img
+                    width="500px;"
+                    class="shoe-icon rotate3d"
+                    src="../Assets/img/shoe-icon.svg">
+            </div> -->
+            <div class="halfer" style=" opacity: 0;margin: auto!important;position: relative;max-width: 535px;padding: 25vh 0px 0px 0px;filter: drop-shadow(2px 4px 30px #07002b);text-align: center;">
+                <img class="nova-logo" src="../Assets/img/fullnova-logo.svg">
+                <h4 style="text-align: left;">Experience the most advanced shopping automation software available on the
+                    market...</h4>
+                <p id="animated-text" style="text-align: left;">What do you get when you mix state-of-the-art
+                    technologies, a beautiful and comprehensive UI and a team of software developers
+                    fully dedicated to its maintenance? NOVA, The most exclusive, easy, efficient
+                    and overall advanced solution on the market.</p>
+                <form class="login form" onsubmit="return false">
+                    <!-- <label for="username">Username</label> -->
+                    <input style="max-width: 300px; margin: auto;" spellcheck="false" name="username" type="email" id="username" placeholder="Username">
+                    <!-- <label for="password">Password</label> -->
+                    <input style="max-width: 300px; margin: auto; margin-top: 20px;" spellcheck="false" name="password" type="password" id="password" placeholder="Password">
+                    <button class="btn" id="login-submit" style="margin-top: 20px; width: 126px;">Login</button>
+                    <button class="btn btn-secondary" id="register-button" style="border: 2px solid rgba(255, 255, 255, 0.336)">Purchase</button>
+                </form>
+            </div>
+
+        </div>
+
+        <div class="window-controls-bar"></div>
+        <div class="window-controls">
+            <div id="close"></div>
+            <div id="minimize"></div>
+            <div id="maximize"></div>
+        </div>
+
+        </div>
+
+        <div id="mute-button"></div>
+        <div id="console-button" style="display: none;"></div>
+        <div id="footer-buttons">
+            <button id="get-cloud" class="inline-item btn btn-secondary btn-small" style="display: none;">Get Cloud Accounts</button>
+            <button id="request-item" class="inline-item btn btn-secondary btn-small" style="display: none;">Request Item</button>
+            <button id="add-item" class="inline-item btn btn-secondary btn-small" style="display: none;">Add Private Sku</button>
+            <input placeholder="SKU/ASIN" id="request-sku" type="text">
+            <input placeholder="Item Name" id="request-name" type="text">
+            <select class="select" name="request-module-selection" id="request-sku-module" style="display:none;">
+                <option value="Amazon">Amazon US</option>
+                <option value="Walmart">Walmart</option>
+                <option value="amazonca">Amazon CA</option>
+                <option value="amazonuk">Amazon UK</option>
+                <option value="amazonjp">Amazon JP</option>
+                <option value="amazonit">Amazon IT</option>
+                </select>
+            <input placeholder="Max Price" id="max-price" type="text">    
+            <button id="send-request-item" class="inline-item btn btn-secondary btn-small" style="display:none;">Request</button>
+            <button id="send-add-item" class="inline-item btn btn-secondary btn-small" style="display:none;">Add</button>
+            <button id="cancel-request-item" class="inline-item btn btn-secondary btn-small" style="display:none;">Cancel</button>
+            <button id="buy-server" class="inline-item btn btn-secondary btn-small" style="display: none;">Rent a Server</button>
+            <img class="arson-logo" src="../Assets/img/arson-logo.png">
+            <button id="buy-server1" class="inline-item btn btn-secondary btn-small" style="display: none;">Basic (8 Cores/8GB)</button>
+            <button id="buy-server2" class="inline-item btn btn-secondary btn-small" style="display: none;">Plus (12 Cores/12GB)</button>
+            <button id="buy-server3" class="inline-item btn btn-secondary btn-small" style="display: none;">VIP (16 Cores/16GB)</button>
+            <button id="buy-server4" class="inline-item btn btn-secondary btn-small" style="display: none;">Gold (24 Cores/24GB)</button>
+            <button id="buy-exit" class="inline-item btn btn-secondary btn-small" style="display: none;">Cancel</button>
+
+
+
+
+        </div>
+        <div class="disclaimer">By using the NOVA software you agree that the software
+            is provided as-is, and that you and only you are responsible for any
+            repercussions that might arise from its use.</div>
+        <div id="loot-graphic-container">
+            <div class="loot-inner"></div>
+        </div>
+        <script>
+            require('./app')
+        </script>
+
+        <div id="console">
+            <div style="display:inline-block; margin-right:5px;" id="console-close">x
+            </div>
+            <h3 style="display:inline-block;">Console</h3>
+            <div id="console-content">
+                <div>
+                    <p>
+                        Nova Initialized;
+                    </p>
+                </div>
+                <section style="display:flex;  align-items: center;   ">
+                    <div
+                        style="display:inline-block;margin-right:5px;width:5px;color:#9FEAF9;opacity:.5;">></div>
+                    <input id="user-console-input" type="text"></input>
+                </section>
+            </div>
+
+        </div>
+    </body>
+</html>

@@ -1,0 +1,3 @@
+Sanitized during open-source cleanup.
+
+The original file contained captured page content with user-specific email and session details.

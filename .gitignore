@@ -1,0 +1,43 @@
+# Root-level repo hygiene for the public archive monorepo.
+.DS_Store
+
+# Dependencies
+**/node_modules/
+**/jspm_packages/
+**/bower_components/
+
+# Environment and private data
+**/.env
+**/.env.local
+**/.env.development.local
+**/.env.production.local
+**/.env.test
+**/.env.test.local
+**/private/
+
+# Logs and coverage
+**/logs/
+**/*.log
+**/coverage/
+**/.nyc_output/
+**/test-results/
+**/playwright-report/
+
+# Common build outputs and caches
+**/dist/
+**/out/
+**/.next/
+**/.nuxt/
+**/.cache/
+**/.parcel-cache/
+**/.serverless/
+**/.dynamodb/
+**/.yarn/cache/
+**/.yarn/unplugged/
+
+# Generated binaries and machine-specific artifacts
+**/bin/proteus*
+**/nova-cloud.exe
+**/nova-task-engine.exe
+**/build/config.gypi
+

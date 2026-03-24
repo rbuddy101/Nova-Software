@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 61 61" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <g id="Artboard1" transform="matrix(1,0,0,1,-29.1925,-20.7631)">
+        <rect x="29.193" y="20.763" width="60.16" height="60.16" style="fill:none;"/>
+        <clipPath id="_clip1">
+            <rect x="29.193" y="20.763" width="60.16" height="60.16"/>
+        </clipPath>
+        <g clip-path="url(#_clip1)">
+            <g transform="matrix(1,0,0,1.00861,29.1925,20.7631)">
+                <rect x="0" y="0" width="60.16" height="59.646" style="fill:rgb(255,0,91);"/>
+            </g>
+            <g transform="matrix(1,0,0,1,31.1021,19.2952)">
+                <circle cx="22.222" cy="25.378" r="14.255" style="fill:white;"/>
+            </g>
+            <g transform="matrix(1,0,0,1,32.2454,22.9891)">
+                <path d="M26.509,23.52L47.231,44.242L43.194,48.279L22.043,27.128L26.509,23.52Z" style="fill:white;"/>
+            </g>
+            <g transform="matrix(0.634085,0,0,0.634085,39.2333,28.5813)">
+                <circle cx="22.222" cy="25.378" r="14.255" style="fill:rgb(255,0,91);"/>
+            </g>
+        </g>
+    </g>
+</svg>

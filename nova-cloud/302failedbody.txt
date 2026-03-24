@@ -1,0 +1,3 @@
+Sanitized during open-source cleanup.
+
+The original file contained captured redirect or challenge page contents from a live session.

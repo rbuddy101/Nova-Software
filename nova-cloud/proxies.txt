@@ -1,0 +1,4 @@
+# Sanitized during open-source cleanup.
+# Example proxy format:
+# host:port
+# host:port:username:password

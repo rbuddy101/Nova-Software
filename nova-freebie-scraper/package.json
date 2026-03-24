@@ -1,0 +1,26 @@
+{
+  "name": "nova-freebie-scraper",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Archived social-source scraper for Amazon deal discovery and alerting.",
+  "main": "main.js",
+  "dependencies": {
+    "discord-webhook-node": "^1.1.8",
+    "discord.js": "^14.11.0",
+    "kill-process-by-name": "^1.0.5",
+    "mongoose": "^6.3.6",
+    "path": "^0.12.7",
+    "playwright": "^1.22.2",
+    "socket.io-client": "^4.5.1",
+    "tough-cookie": "^4.0.0",
+    "user-agents": "^1.0.1035",
+    "uuid": "^8.3.2"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.22.2"
+  },
+  "scripts": {},
+  "keywords": [],
+  "author": "Nova Software LLC",
+  "license": "ISC"
+}

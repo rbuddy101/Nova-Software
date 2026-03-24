@@ -1,0 +1,18 @@
+{
+  "name": "nova-cloud-archive",
+  "private": true,
+  "version": "0.0.0-archive",
+  "description": "Archived Amazon-focused backend service from the Nova Software stack.",
+  "scripts": {
+    "preinstall": "npx npm-force-resolutions"
+  },
+  "resolutions": {},
+  "dependencies": {
+    "ipc-node-go": "^0.2.0",
+    "messenger": "^0.0.9",
+    "mongoose": "^6.0.8",
+    "request": "^2.88.2",
+    "socket.io-client": "^4.1.2",
+    "websocket": "^1.0.34"
+  }
+}

@@ -1,0 +1,13 @@
+1. best way to monitor Shopify captcha checkpoints
+
+submitting the checkpoint form with a bad recap value
+
+2. Convert Product Id to Variant Id
+<product_link>.json
+
+3. 'checkout[shipping_rate][id]' can be set to "`" to use the default shipping rate
+
+4.  _y and _shopify_y cookies should match. If there's < 2 0's in them they wont work
+
+5. Find products on site 
+site.com/products.json and use limit=999999 or whatever limit you want

@@ -1,0 +1,173 @@
+// Gets checkout url and merchandiseId
+
+fetch("https://funko-shop.myshopify.com/api/2021-10/graphql.json", {
+    "headers": {
+        "accept": "*/*",
+        "accept-language": "en-US,en;q=0.9",
+        "content-type": "application/json",
+        "sec-ch-ua": "\".Not/A)Brand\";v=\"99\", \"Google Chrome\";v=\"103\", \"Chromium\";v=\"103\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "cross-site",
+        "x-shopify-storefront-access-token": "4eb5f4032b466d0238c9038908837f87",
+        "Referer": "https://www.funko.com/",
+        "Referrer-Policy": "strict-origin-when-cross-origin"
+    },
+    "body": "{\"operationName\":\"cartDiscountCodesUpdate\",\"variables\":{\"discountCodes\":[],\"cartId\":\"Z2lkOi8vc2hvcGlmeS9DYXJ0LzE0MDZmOWE0NTkyZDg5M2M5ZmYxYmIyODdmMGQ0ZTk4\"},\"query\":\"mutation cartDiscountCodesUpdate($cartId: ID!, $discountCodes: [String!]) {\\n  cartDiscountCodesUpdate(cartId: $cartId, discountCodes: $discountCodes) {\\n    cart {\\n      attributes {\\n        key\\n        value\\n        __typename\\n      }\\n      checkoutUrl\\n      discountCodes {\\n        applicable\\n        code\\n        __typename\\n      }\\n      estimatedCost {\\n        subtotalAmount {\\n          amount\\n          currencyCode\\n          __typename\\n        }\\n        totalAmount {\\n          amount\\n          currencyCode\\n          __typename\\n        }\\n        totalTaxAmount {\\n          amount\\n          currencyCode\\n          __typename\\n        }\\n        totalDutyAmount {\\n          amount\\n          currencyCode\\n          __typename\\n        }\\n        __typename\\n      }\\n      id\\n      lines(first: 250) {\\n        edges {\\n          node {\\n            attributes {\\n              key\\n              value\\n              __typename\\n            }\\n            discountAllocations {\\n              discountedAmount {\\n                amount\\n                currencyCode\\n                __typename\\n              }\\n              __typename\\n            }\\n            estimatedCost {\\n              subtotalAmount {\\n                amount\\n                currencyCode\\n                __typename\\n              }\\n              totalAmount {\\n                amount\\n                currencyCode\\n                __typename\\n              }\\n              __typename\\n            }\\n            id\\n            merchandise {\\n              ... on ProductVariant {\\n                availableForSale\\n                compareAtPriceV2 {\\n                  amount\\n                  currencyCode\\n                  __typename\\n                }\\n                id\\n                image {\\n                  src\\n                  __typename\\n                }\\n                priceV2 {\\n                  amount\\n                  currencyCode\\n                  __typename\\n                }\\n                product {\\n                  collections(first: 250) {\\n                    edges {\\n                      node {\\n                        id\\n                        handle\\n                        title\\n                        __typename\\n                      }\\n                      __typename\\n                    }\\n                    __typename\\n                  }\\n                  handle\\n                  id\\n                  title\\n                  __typename\\n                }\\n                sku\\n                unitPrice {\\n                  amount\\n                  currencyCode\\n                  __typename\\n                }\\n                __typename\\n              }\\n              __typename\\n            }\\n            quantity\\n            __typename\\n          }\\n          __typename\\n        }\\n        __typename\\n      }\\n      __typename\\n    }\\n    userErrors {\\n      code\\n      field\\n      message\\n      __typename\\n    }\\n    __typename\\n  }\\n}\"}",
+    "method": "POST"
+});
+
+// Response
+{
+    "data": {
+        "cartDiscountCodesUpdate": {
+            "cart": {
+                "attributes": [],
+                "checkoutUrl": "http:\/\/checkout.funko.com\/cart\/c\/1406f9a4592d893c9ff1bb287f0d4e98",
+                "discountCodes": [],
+                "estimatedCost": {
+                    "subtotalAmount": {
+                        "amount": "15.0",
+                        "currencyCode": "USD",
+                        "__typename": "MoneyV2"
+                    },
+                    "totalAmount": {
+                        "amount": "16.49",
+                        "currencyCode": "USD",
+                        "__typename": "MoneyV2"
+                    },
+                    "totalTaxAmount": {
+                        "amount": "1.49",
+                        "currencyCode": "USD",
+                        "__typename": "MoneyV2"
+                    },
+                    "totalDutyAmount": null,
+                    "__typename": "CartEstimatedCost"
+                },
+                "id": "Z2lkOi8vc2hvcGlmeS9DYXJ0LzE0MDZmOWE0NTkyZDg5M2M5ZmYxYmIyODdmMGQ0ZTk4", 
+                "lines": {
+                    "edges": [{
+                        "node": {
+                            "attributes": [],
+                            "discountAllocations": [],
+                            "estimatedCost": {
+                                "subtotalAmount": {
+                                    "amount": "15.0",
+                                    "currencyCode": "USD",
+                                    "__typename": "MoneyV2"
+                                },
+                                "totalAmount": {
+                                    "amount": "15.0",
+                                    "currencyCode": "USD",
+                                    "__typename": "MoneyV2"
+                                },
+                                "__typename": "CartLineEstimatedCost"
+                            },
+                            "id": "Z2lkOi8vc2hvcGlmeS9DYXJ0TGluZS9jOWRjZmYwZjg4ZDk0MDQyOWJjMzJmYzNlNTM4MWJiMD9jYXJ0PTE0MDZmOWE0NTkyZDg5M2M5ZmYxYmIyODdmMGQ0ZTk4",
+                            "merchandise": {
+                                "availableForSale": true,
+                                "compareAtPriceV2": null,
+                                "id": "Z2lkOi8vc2hvcGlmeS9Qcm9kdWN0VmFyaWFudC80MjE0ODI4NzQ3OTk5Nw==", // IMPORTANT this is merchandise id specific to each item
+                                "image": {
+                                    "src": "https:\/\/cdn.shopify.com\/s\/files\/1\/1052\/2158\/products\/61734A_Disney_Ralph_VinylSODA_GLAM-WEB.png?v=1658443397",
+                                    "__typename": "Image"
+                                },
+                                "priceV2": {
+                                    "amount": "15.0",
+                                    "currencyCode": "USD",
+                                    "__typename": "MoneyV2"
+                                },
+                                "product": {
+                                    "collections": {
+                                        "edges": [{
+                                            "node": {
+                                                "id": "Z2lkOi8vc2hvcGlmeS9Db2xsZWN0aW9uLzc2NTY3MDg1MTIy",
+                                                "handle": "discount-eligible",
+                                                "title": "Discount Eligible",
+                                                "__typename": "Collection"
+                                            },
+                                            "__typename": "CollectionEdge"
+                                        }, {
+                                            "node": {
+                                                "id": "Z2lkOi8vc2hvcGlmeS9Db2xsZWN0aW9uLzE1OTA3OTYyODg2Ng==",
+                                                "handle": "disney",
+                                                "title": "Disney",
+                                                "__typename": "Collection"
+                                            },
+                                            "__typename": "CollectionEdge"
+                                        }, {
+                                            "node": {
+                                                "id": "Z2lkOi8vc2hvcGlmeS9Db2xsZWN0aW9uLzE1OTA3OTY2MTYzNA==",
+                                                "handle": "featured",
+                                                "title": "Featured",
+                                                "__typename": "Collection"
+                                            },
+                                            "__typename": "CollectionEdge"
+                                        }, {
+                                            "node": {
+                                                "id": "Z2lkOi8vc2hvcGlmeS9Db2xsZWN0aW9uLzE1OTg5MTM5MDUzMA==",
+                                                "handle": "animation-cartoons",
+                                                "title": "Animation \u0026 Cartoons",
+                                                "__typename": "Collection"
+                                            },
+                                            "__typename": "CollectionEdge"
+                                        }, {
+                                            "node": {
+                                                "id": "Z2lkOi8vc2hvcGlmeS9Db2xsZWN0aW9uLzE2MTY1NjY2ODIyNg==",
+                                                "handle": "employee-discount-eligible",
+                                                "title": "Employee Discount Eligible",
+                                                "__typename": "Collection"
+                                            },
+                                            "__typename": "CollectionEdge"
+                                        }, {
+                                            "node": {
+                                                "id": "Z2lkOi8vc2hvcGlmeS9Db2xsZWN0aW9uLzE2MzU5NDYwMDUxNA==",
+                                                "handle": "new-releases",
+                                                "title": "New Releases",
+                                                "__typename": "Collection"
+                                            },
+                                            "__typename": "CollectionEdge"
+                                        }, {
+                                            "node": {
+                                                "id": "Z2lkOi8vc2hvcGlmeS9Db2xsZWN0aW9uLzI0MTA2NjM0NDYzNw==",
+                                                "handle": "shop-all",
+                                                "title": "Shop All",
+                                                "__typename": "Collection"
+                                            },
+                                            "__typename": "CollectionEdge"
+                                        }, {
+                                            "node": {
+                                                "id": "Z2lkOi8vc2hvcGlmeS9Db2xsZWN0aW9uLzI2MjYxODEyMDM4MQ==",
+                                                "handle": "new-arrivals",
+                                                "title": "New Arrivals",
+                                                "__typename": "Collection"
+                                            },
+                                            "__typename": "CollectionEdge"
+                                        }],
+                                        "__typename": "CollectionConnection"
+                                    },
+                                    "handle": "disney-wreck-it-ralph-vinyl-soda",
+                                    "id": "Z2lkOi8vc2hvcGlmeS9Qcm9kdWN0LzcyOTg5NjcxNzUzNTc=",
+                                    "title": "Wreck-It Ralph",
+                                    "__typename": "Product"
+                                },
+                                "sku": "61734",
+                                "unitPrice": null,
+                                "__typename": "ProductVariant"
+                            },
+                            "quantity": 1,
+                            "__typename": "CartLine"
+                        },
+                        "__typename": "CartLineEdge"
+                    }],
+                    "__typename": "CartLineConnection"
+                },
+                "__typename": "Cart"
+            },
+            "userErrors": [],
+            "__typename": "CartDiscountCodesUpdatePayload"
+        }
+    }
+}
