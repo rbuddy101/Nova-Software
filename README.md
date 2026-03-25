@@ -20,15 +20,7 @@ This monorepo groups the main surviving codebases side by side for documentation
 
 ## System Shape
 
-```mermaid
-flowchart LR
-  desktop["nova-front-end-application<br/>Desktop client"] --> cloud["nova-cloud<br/>Cloud purchasing backend"]
-  desktop --> engine["nova-task-engine<br/>Execution runtime"]
-  scraper["nova-freebie-scraper<br/>Deal discovery"] --> cloud
-  scraper --> desktop
-  cloud --> desktop
-  engine --> desktop
-```
+
 
 ## How The Pieces Fit Together
 
